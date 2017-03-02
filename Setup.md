@@ -1,1 +1,5 @@
-#How do you setup Casters?
+#Casters Setup
+
+###Required Dependencies
+
+###Download and Installation
