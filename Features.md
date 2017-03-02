@@ -1,7 +1,7 @@
 #Casters Plugin Capabilities
 
 ##Commands
-/casters <page> - Displays all casters commands.
+/casters /<page> - Displays all casters commands.
 
 ###Casters
 
