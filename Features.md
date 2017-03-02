@@ -3,7 +3,7 @@
 ##Commands
 
 ###Casters
-/casters - Displays all casters commands. </br>
+/casters - Displays all casters commands.  
 /casters armor - Displays all the armor that the Caster can wear.
 /casters weapon - Displays all the weapons (and damages) that a Caster deals.
 /casters classes - Displays all the available classes.
