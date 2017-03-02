@@ -1,1 +1,1 @@
-Minecraft Plugin Developed By Minh Vu.
+Casters Minecraft Plugin Developed By Minh Vu (SirGoldenNugget).
