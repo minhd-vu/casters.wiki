@@ -10,22 +10,20 @@
 - From there, all classes at the start of line ~200, races start at ~400, and jobs at ~450.
 - Individuals can change the name, description, base statistics, what armor the class can wear, what tools the class can use, how much damage the class does, and the casts/skills/abilities the class has.
 ```Java
-Type paladin = new Type("Paladin", "Description");
-paladin.setStrength(1);
-paladin.setConstitution(1);
-paladin.setDexterity(1);
-paladin.setIntellect(1);
-paladin.setWisdom(1);
-paladin.getArmor().add(Material.DIAMOND_HELMET);
-paladin.getArmor().add(Material.DIAMOND_CHESTPLATE);
-paladin.getArmor().add(Material.DIAMOND_LEGGINGS);
-paladin.getArmor().add(Material.DIAMOND_BOOTS);
-paladin.getWeapon().put(Material.SHIELD, 3);
-paladin.getWeapon().put(Material.DIAMOND_SWORD, 5);
-paladin.getWeapon().put(Material.IRON_SWORD, 4);
-paladin.getWeapon().put(Material.GOLD_SWORD, 3);
-paladin.getWeapon().put(Material.STONE_SWORD, 2);
-paladin.getWeapon().put(Material.WOOD_SWORD, 1);
-paladin.getCasts().put("Reflect", 1);
-paladin.getCasts().put("Bandage", 1);
+Type type = new Type("Name", "Description");
+type.setStrength(1);
+type.setConstitution(1);
+type.setDexterity(1);
+type.setIntellect(1);
+type.setWisdom(1);
+type.getArmor().add(Material.DIAMOND_HELMET);
+type.getArmor().add(Material.DIAMOND_CHESTPLATE);
+type.getArmor().add(Material.DIAMOND_LEGGINGS);
+type.getArmor().add(Material.DIAMOND_BOOTS);
+type.getWeapon().put(Material.DIAMOND_SWORD, 5);
+type.getWeapon().put(Material.IRON_SWORD, 4);
+type.getWeapon().put(Material.GOLD_SWORD, 3);
+type.getWeapon().put(Material.STONE_SWORD, 2);
+type.getWeapon().put(Material.WOOD_SWORD, 1);
+type.getCasts().put("Cast", 1);
 ```
