@@ -22,6 +22,14 @@
 /casters whois - Displays the class, race, and job of another Caster.  
 
 ###Cast
+/cast bandage - Heal yourself or a party member.
+/cast bash - Bash your opponent and interrupt his/her cast.
+/cast beasts - Summon a pack of wolves.
+/cast bolt - Strike your opponent with lightning.
+/cast bomb - Place a bomb at your opponent's feet.
+/cast chainlightning - Consecutively strikes lightning on those near.
+/cast charge - Charge at your opponent and stun him/her.
+/cast darkbomb - Launch a Wither Skull at your opponent and wither him/her.
 
 ###Party
 
