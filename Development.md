@@ -27,3 +27,27 @@ type.getWeapon().put(Material.STONE_SWORD, 2);
 type.getWeapon().put(Material.WOOD_SWORD, 1);
 type.getCasts().put("Cast", 1);
 ```
+
+###Changing Cast Values
+- Within Each Cast<Name> (or Passive<Name>) File In The Constructor There Are Values.
+- Change The Values There In Order To Modify The Cast.
+```Java
+public CastFireball(String name, String description)
+{
+	super(name, description);
+	warmup.setDuration(0);
+	warmup.setAmplifier(0);
+	cooldown.setCooldown(40);
+	manacost = 3;
+	timer = 100;
+	damage = 2;
+	velocity = 1.5;
+	gravity = true;
+	fireballfireticks = 100;
+	targetfireticks = 50;
+	areaofeffect = 1;
+	explosion = 0;
+	incendiary = false;
+	singletarget = true;
+}
+```
