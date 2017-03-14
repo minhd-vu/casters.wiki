@@ -1,10 +1,10 @@
-#How to Further Develop the Casters Plugin
+# How to Further Develop the Casters Plugin
 
-###Setting Up the Project in IntelliJ
+### Setting Up the Project in IntelliJ
 - Those who wish to add on to the project should have the latest version of the IntelliJ IDEA IDE along with the latest versions of java.
 - From there, within the main menu, follow these [directions](https://www.jetbrains.com/help/idea/2016.3/setting-up-a-local-git-repository.html).
 
-###Changing Classes/Races/Jobs
+### Changing Classes/Races/Jobs
 - In order to change classes, you must navigate to the Main.java file within the project.
 - From there, all classes at the start of line ~200, races start at ~400, and jobs at ~450.
 - Individuals can change the name, description, base statistics, what armor the class can wear, what tools the class can use, how much damage the class does, and the casts/skills/abilities the class has.
@@ -27,7 +27,7 @@ type.getWeapon().put(Material.WOOD_SWORD, 1);
 type.getCasts().put("Cast", 1);
 ```
 
-###Changing Cast Values
+### Changing Cast Values
 - Within Each Cast<Name> (or Passive<Name>) File In The Constructor There Are Values.
 - Change The Values There In Order To Modify The Cast.
 ```Java
