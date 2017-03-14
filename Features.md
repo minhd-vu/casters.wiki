@@ -1,13 +1,13 @@
-#Casters Plugin Capabilities
+# Casters Plugin Capabilities
 
-##Commands
+## Commands
 - Commands Are Split Up Into 5 Branches.
 - Casters Contains The General Commands.
 - Party Contains Commands Dealing With Partying And Grouping.
 - Cast Contains All Possible Casts/Skills (But The Player Must Have The Cast In Order To Use It).
 - Wand Contains General Wand Info Commands.
 
-###Casters
+### Casters
 /casters - Displays all casters commands.  
 /casters armor - Displays all the armor that the Caster can wear.  
 /casters weapon - Displays all the weapons (and damages) that a Caster deals.  
@@ -21,7 +21,7 @@
 /casters stats - Displays the Caster's current stats.  
 /casters whois - Displays the class, race, and job of another Caster.  
 
-###Cast
+### Cast
 /cast bandage - Heal yourself or a party member.  
 /cast bash - Bash your opponent and interrupt his/her cast.  
 /cast beasts - Summon a pack of wolves.  
@@ -31,10 +31,10 @@
 /cast charge - Charge at your opponent and stun him/her.  
 /cast darkbomb - Launch a Wither Skull at your opponent and wither him/her.  
 
-###Party
+### Party
 
-###Chat
+### Chat
 
-###Wand
+### Wand
 
-##Statistics
+## Statistics
