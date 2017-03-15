@@ -28,7 +28,7 @@ type.getCasts().put("Cast", 1);
 
 ### Changing Cast Values
 - Within each Cast<Name> (or Passive<Name>) file in the constructor there are values.
-- Change the values there in order to modify the cast.
+- Change the values there in order to modify the Cast.
 ```Java
 public CastFireball(String name, String description)
 {
