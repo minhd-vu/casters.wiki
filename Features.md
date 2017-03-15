@@ -1,11 +1,11 @@
 # Casters Plugin Capabilities
 
 ## Commands
-- Commands Are Split Up Into 5 Branches.
-- Casters Contains The General Commands.
-- Party Contains Commands Dealing With Partying And Grouping.
-- Cast Contains All Possible Casts/Skills (But The Player Must Have The Cast In Order To Use It).
-- Wand Contains General Wand Info Commands.
+- Commands are split up into five branches.
+- Casters contains the general commands.
+- Party contains commands dealing with partying and grouping.
+- Cast contains all possible Casts (but the Player must have the Cast in order to use it).
+- Wand contains general wand info commands.
 
 ### Casters
 /casters - Displays all casters commands.  
