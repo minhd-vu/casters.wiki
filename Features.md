@@ -22,7 +22,7 @@
 /casters whois - Displays the class, race, and job of another Caster.  
 
 ### Cast
-/casts - Shows the "Hover Cast" heads for casting.
+/casts - Shows the "Hover Cast" heads for casting.  
 /cast <name> info - Shows information about that individual cast.  
 /cast bandage - Heal yourself or a party member.  
 /cast bash - Bash your opponent and interrupt his/her cast.  
