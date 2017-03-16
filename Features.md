@@ -34,22 +34,22 @@
 /cast darkbomb - Launch a Wither Skull at your opponent and wither him/her.  
 
 ### Party
-/party - Lists all party commands
-/party create - Creates a party.
-/party invite - Invites someone to the party.
-/party remove - Removes someone from the party.
-/party accept - Accept a party invitation.
-/party decline - Decline a party invitation.
-/party members - Shows who is in the party and the party leader.
-/party leader <name> - Sets a new party leader.
-/party disband - Disbands the party.
-/party leave - Leave the current party.
-/party chat - Chat in the party channel.
-/party merge - Merge two parties together.
+/party - Lists all party commands.  
+/party create - Creates a party.  
+/party invite - Invites someone to the party.  
+/party remove - Removes someone from the party.  
+/party accept - Accept a party invitation.  
+/party decline - Decline a party invitation.  
+/party members - Shows who is in the party and the party leader.  
+/party leader <name> - Sets a new party leader.  
+/party disband - Disbands the party.  
+/party leave - Leave the current party.  
+/party chat - Chat in the party channel.  
+/party merge - Merge two parties together.  
 
 ### Chat
-/chat channel - Lists all channels.
-/chat channel <channel> - Join that chat channel.
-/chat titles - Lists all possible chat titles.
+/chat channel - Lists all channels.  
+/chat channel <channel> - Join that chat channel.  
+/chat titles - Lists all possible chat titles.  
 
 ## Statistics
