@@ -23,7 +23,7 @@
 
 ### Cast
 /casts - Shows the "Hover Cast" heads for casting.
-/cast <name> info - Shows information about that individual cast.
+/cast <name> info - Shows information about that individual cast.  
 /cast bandage - Heal yourself or a party member.  
 /cast bash - Bash your opponent and interrupt his/her cast.  
 /cast beasts - Summon a pack of wolves.  
